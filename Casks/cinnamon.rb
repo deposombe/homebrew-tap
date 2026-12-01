@@ -1,6 +1,6 @@
 cask "cinnamon" do
-  version "1.0"
-  sha256 "99a6ae609ee9815e439fdfdb34d6293ccb3905caa79cbf91a86534089e4026c7"
+  version "1.0.1"
+  sha256 "4804729e4e93d06801a9156867ce613e93a84cc050a42348984af6755f3748ce"
 
   url "https://github.com/deposombe/Cinnamon-releases/releases/download/v#{version}/Cinnamon-#{version}.dmg"
   name "Cinnamon"
